@@ -1,0 +1,10 @@
+{
+    "id": "settingsbrowser",
+    "name": "Settings Browser",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Browse and manage all Obsidian settings in a convenient tabbed popup window",
+    "author": "Your Name",
+    "authorUrl": "",
+    "isDesktopOnly": false
+}
